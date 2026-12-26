@@ -2,13 +2,137 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="083y3Fw1qKEPF2ODXPwMPUa_n17-kcxBTczCRg4a-d0" />
-  <title>MyLord MCP</title>
+  <meta name="description" content="MyLord MCP는 Rust로 제작된 경량 원격 Model Context Protocol(MCP) 서버입니다. 토큰 효율적인 파일·코드 도구와 안전한 원격 연결을 지원하며 곧 공개 배포 예정입니다.">
+  <title>MyLord MCP — 경량 원격 MCP 서버</title>
+  <link rel="canonical" href="https://morzi2021-droid.github.io/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/icon.png" type="image/png">
   <link rel="apple-touch-icon" href="/icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111318;
+      --card: #191d26;
+      --border: #2a3040;
+      --text: #e8ecf4;
+      --muted: #9aa4b8;
+      --accent: #38bdf8;
+      --badge-bg: rgba(56, 189, 248, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      display: flex;
+      justify-content: center;
+      padding: 48px 20px;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    header img {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--badge-bg);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin: 0 0 32px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    li strong {
+      color: var(--text);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
-  <p>MyLord MCP Icon Host</p>
+  <main>
+    <header>
+      <img src="/icon.png" alt="MyLord MCP 아이콘" width="64" height="64">
+      <div>
+        <h1>MyLord MCP</h1>
+        <span class="badge">곧 공개 배포 예정</span>
+      </div>
+    </header>
+
+    <p class="lead">
+      MyLord MCP는 AI 클라이언트와 작업 공간을 빠르고 안전하게 연결하기 위해 Rust로 개발된 경량 원격 Model Context Protocol(MCP) 서버입니다. 현재 최종 안정화 작업을 진행 중이며, 곧 공개 배포될 예정입니다.
+    </p>
+
+    <section>
+      <h2>주요 특징</h2>
+      <ul>
+        <li><strong>경량 Rust 단일 바이너리:</strong> 낮은 메모리 점유율과 빠른 응답 속도로 안정적인 상시 실행을 지원합니다.</li>
+        <li><strong>토큰 효율적인 도구 구성:</strong> 파일 범위 조회, 코드 심볼 탐색, 배치 읽기, 출력 크기 제한 등을 통해 불필요한 토큰 소모를 줄입니다.</li>
+        <li><strong>원격 MCP 및 보안 인증:</strong> OAuth 2.1(PKCE) 기반 인증과 최신 MCP 프로토콜 호환성을 제공해 원격 환경에서도 안전하게 연동할 수 있습니다.</li>
+        <li><strong>실용적인 개발 워크플로 지원:</strong> 파일 편집, 검색, Git 상태 확인, 백그라운드 명령 실행 및 로그 추적을 하나의 서버에서 깔끔하게 처리합니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>공개 배포 안내</h2>
+      <p style="margin: 0; color: var(--muted);">
+        문서 정리와 최종 검증이 마무리되는 대로 설치 가이드, 설정 예시, 릴리스 바이너리를 함께 공개할 예정입니다.
+      </p>
+    </section>
+
+    <footer>
+      MyLord MCP &mdash; Lightweight Remote Model Context Protocol Server
+    </footer>
+  </main>
 </body>
 </html>
